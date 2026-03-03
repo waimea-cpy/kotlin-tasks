@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotlin Practice Tasks</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="kicker">&#9651; Complete Task Set &mdash; 42 Exercises</div>
+  <h1>Kotlin <em>Practice</em><br>From Zero to Hero</h1>
+  <p>Everything in one place &mdash; from your very first <code style="background:rgba(255,255,255,.06);padding:.1em .4em;border-radius:3px;color:#a78bfa">println()</code> to multi-list challenges. <strong>Work through in order</strong>, or jump straight to any topic. Tick tasks off as you go.</p>
+</header>
+
+<div class="progress-wrap">
+  <div class="progress-track"><div class="progress-fill" id="pFill"></div></div>
+  <div class="progress-label" id="pLabel"><strong>0</strong> / 42 done</div>
+</div>
+
+<div class="controls">
+  <div class="controls-inner">
+    <div class="filter-group">
+      <label>Difficulty</label>
+      <button class="filter-btn active-all" data-fd="all" onclick="setFilter('fd','all',this)">All</button>
+      <button class="filter-btn" data-fd="1" onclick="setFilter('fd','1',this)">&#11042; Very Easy</button>
+      <button class="filter-btn" data-fd="2" onclick="setFilter('fd','2',this)">&#11042;&#11042; Easy</button>
+      <button class="filter-btn" data-fd="3" onclick="setFilter('fd','3',this)">&#11042;&#11042;&#11042; Medium</button>
+      <button class="filter-btn" data-fd="4" onclick="setFilter('fd','4',this)">&#11042;&#11042;&#11042;&#11042; Spicy</button>
+    </div>
+    <div class="controls-divider"></div>
+    <div class="filter-group">
+      <label>Type</label>
+      <button class="filter-btn active-all" data-ft="all" onclick="setFilter('ft','all',this)">All</button>
+      <button class="filter-btn" data-ft="build" onclick="setFilter('ft','build',this)">Build It</button>
+      <button class="filter-btn" data-ft="fix" onclick="setFilter('ft','fix',this)">Fix It</button>
+      <button class="filter-btn" data-ft="finish" onclick="setFilter('ft','finish',this)">Finish It</button>
+    </div>
+    <button class="collapse-btn" onclick="collapseAll()">Collapse All</button>
+  </div>
+</div>
+
+<div class="stats-bar">
+  <span id="statsLabel">Showing <strong>42</strong> tasks</span>
+</div>
+
+<main class="main" id="taskMain"></main>
+<div class="no-results" id="noResults">No tasks match those filters. Try a different combination.</div>
+
+<footer>
+  <em>42 tasks</em> &nbsp;&middot;&nbsp; variables &middot; input &middot; branching &middot; loops &middot; lists &middot; putting it together &nbsp;&middot;&nbsp; good luck &#9995;
+</footer>
+
+<script src="js/tasks.js"></script>
+</body>
+</html>
